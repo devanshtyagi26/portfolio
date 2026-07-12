@@ -12,6 +12,15 @@ function Hero() {
       "border-green-200 bg-green-50  text-green-800 dark:border-green-800 dark:bg-green-950 dark:text-green-200",
   };
 
+  function downloadCV() {
+    const link = document.createElement("a");
+    link.href = "Devansh_Tyagi_Resume.pdf";
+    link.download = "Devansh_Tyagi_Resume.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  }
+
   return (
     <section
       id="top"
@@ -64,14 +73,13 @@ function Hero() {
               >
                 View projects <ArrowUpRight className="h-4 w-4" />
               </a>
-              <a
-                href="/Devansh_Tyagi_Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
+
+              <button
+                onClick={() => downloadCV()}
                 className="group inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-surface-hover"
               >
                 <Download className="h-4 w-4" /> Resume
-              </a>
+              </button>
               <a
                 href="#contact"
                 className="inline-flex items-center gap-2 rounded-full px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
