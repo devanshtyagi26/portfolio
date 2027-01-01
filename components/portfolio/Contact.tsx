@@ -31,8 +31,8 @@ const links = [
 
 function Contact() {
   return (
-    <section id="contact" className="px-4 sm:px-6 py-15 md:py-28">
-      <div className="mx-auto max-w-5xl">
+    <section id="contact" className="scroll-mt-24 px-4 sm:px-6 py-12 md:py-16">
+      <div className="mx-auto max-w-6xl">
         {/* Kicker */}
         <Reveal>
           <div
@@ -47,13 +47,13 @@ function Contact() {
         <div className="mt-5 grid gap-8 md:grid-cols-[1fr_auto] md:items-end md:gap-12">
           <Reveal delay={0.05}>
             <h2 className="font-display text-balance text-4xl leading-[1.02] tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-              Let's build something
+              Interested in research,
               <br className="hidden sm:block" />
-              worth publishing.
+              engineering, or a new problem?
             </h2>
             <p className="mt-4 sm:mt-5 max-w-lg text-sm sm:text-base leading-relaxed text-muted-foreground">
-              Open to research collaborations, AI/ML roles, and interesting
-              problems. If you have something worth discussing, I'm listening.
+              I&apos;m open to research collaborations and AI/ML roles.
+              Send me a message if you&apos;d like to discuss a project or position.
             </p>
           </Reveal>
 
@@ -63,9 +63,9 @@ function Contact() {
               href="mailto:tyagidevansh3@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3.5 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
+              className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
             >
-              Get in touch
+              Email Devansh
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
           </Reveal>
@@ -73,7 +73,7 @@ function Contact() {
 
         {/* Divider */}
         <Reveal delay={0.14}>
-          <div className="my-10 sm:my-14 h-px bg-border/60" />
+          <div className="my-10 h-px bg-border/60" />
         </Reveal>
 
         {/* Link cards */}
@@ -87,10 +87,10 @@ function Contact() {
                   href={l.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex flex-col justify-between gap-6 sm:gap-8 rounded-2xl border border-border bg-surface/40 p-5 sm:p-6 transition-colors hover:bg-surface/70"
+                  className="group flex flex-col justify-between gap-6 border-t border-border py-5 transition-colors"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-border bg-background text-foreground">
+                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border bg-background text-foreground">
                       <Icon className="h-4 w-4" />
                     </span>
                     <ArrowUpRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-foreground" />

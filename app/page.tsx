@@ -7,7 +7,6 @@ import Experience from "@/components/portfolio/Experience";
 import Skills from "@/components/portfolio/Skills";
 import Education from "@/components/portfolio/Education";
 import Contact from "@/components/portfolio/Contact";
-import Footer from "@/components/portfolio/Footer";
 
 function Portfolio() {
   return (
@@ -35,7 +34,6 @@ function Portfolio() {
       <Experience />
       <Education />
       <Contact />
-      {/* <Footer /> */}
     </main>
   );
 }

@@ -5,17 +5,17 @@ import image from "../../public/profile.jpg";
 
 function Hero() {
   const tagStyles: Record<TagVariant, string> = {
-    info: "border-blue-200  bg-blue-50   text-blue-800  dark:border-blue-800  dark:bg-blue-950  dark:text-blue-200",
+    info: "border-l-2 border-blue-500 pl-2 text-blue-700 dark:text-blue-300",
     warning:
-      "border-amber-200 bg-amber-50  text-amber-800 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-200",
+      "border-l-2 border-amber-500 pl-2 text-amber-700 dark:text-amber-300",
     success:
-      "border-green-200 bg-green-50  text-green-800 dark:border-green-800 dark:bg-green-950 dark:text-green-200",
+      "border-l-2 border-green-500 pl-2 text-green-700 dark:text-green-300",
   };
 
   return (
     <section
       id="top"
-      className="relative px-4 sm:px-6 pb-20 pt-24 md:pt-28 lg:pb-32"
+      className="relative scroll-mt-24 px-4 sm:px-6 pt-24 pb-12 md:pt-28 md:pb-16"
     >
       <div className="mx-auto grid max-w-6xl items-center gap-10 lg:gap-14 lg:grid-cols-[1.15fr_1fr]">
         {/* Left: Text content */}
@@ -23,18 +23,15 @@ function Hero() {
           <Reveal>
             <div
               data-scroll-node
-              className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-3 py-1 text-xs text-muted-foreground"
+              className="inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.16em] text-muted-foreground"
             >
-              <span className="relative flex h-1.5 w-1.5">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60" />
-                <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
-              </span>
-              Available for AI/ML & Research Roles · 2026
+              <span className="h-px w-8 bg-accent" />
+              Available for AI/ML & Research · 2027
             </div>
           </Reveal>
 
           <Reveal delay={0.05}>
-            <h1 className="font-display mt-6 text-balance text-5xl leading-[0.92] tracking-tight sm:text-6xl md:text-7xl lg:text-[7.5rem]">
+            <h1 className="font-display mt-6 text-balance text-5xl leading-[0.92] tracking-tight sm:text-6xl md:text-7xl lg:text-[6.5rem]">
               Devansh
               <br />
               Tyagi<span className="text-accent">.</span>
@@ -43,16 +40,15 @@ function Hero() {
 
           <Reveal delay={0.12}>
             <p className="font-display mt-5 max-w-xl text-balance text-xl italic text-muted-foreground sm:text-2xl md:text-3xl">
-              Building intelligent systems at the intersection of machine
-              learning, research, and real-world impact.
+              I build machine learning systems and study how they behave.
             </p>
           </Reveal>
 
           <Reveal delay={0.2}>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Final-year CS student specializing in AI/ML — transforming complex
-              data into practical solutions through machine learning, full-stack
-              engineering, and computational research.
+              Final-year CS student working in AI/ML, full-stack engineering,
+              and computational research. I build and test machine learning
+              systems on real datasets.
             </p>
           </Reveal>
 
@@ -60,7 +56,7 @@ function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#projects"
-                className="group inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
+                className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
               >
                 View projects <ArrowUpRight className="h-4 w-4" />
               </a>
@@ -68,13 +64,13 @@ function Hero() {
               <a
                 href="/Devansh_Tyagi_Resume.pdf"
                 download="Devansh_Tyagi_Resume.pdf"
-                className="group inline-flex items-center gap-2 rounded-full border border-border bg-surface px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-surface-hover"
+                className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-colors hover:bg-surface"
               >
                 <Download className="h-4 w-4" /> Resume
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-full px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                className="inline-flex min-h-11 items-center gap-2 px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
                 Contact me <ArrowRight className="h-4 w-4" />
               </a>
@@ -82,7 +78,7 @@ function Hero() {
           </Reveal>
         </div>
 
-        {/* Right: Profile image + neural visual */}
+        {/* Right: portrait */}
         <Reveal
           delay={0.15}
           className="flex justify-center items-center relative h-64 sm:h-72 lg:h-96 lg:scale-150"
@@ -97,17 +93,15 @@ function Hero() {
       </div>
 
       {/* Achievement Highlights */}
-      <div className="mx-auto mt-16 max-w-6xl grid grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-4">
+      <div className="mx-auto mt-16 max-w-6xl grid grid-cols-2 gap-3 md:grid-cols-4">
         {ACHIEVEMENTS.map((item) => {
           const Icon = item.icon;
           return (
             <div
               key={item.title}
-              className="flex flex-col gap-2.5 rounded-2xl border border-border bg-surface/40 p-4 md:p-5 transition-colors hover:bg-surface/70"
+              className="flex flex-col gap-3 border-t border-border py-4 md:py-5"
             >
-              <div className="flex h-8 w-8 md:h-9 md:w-9 items-center justify-center rounded-xl border border-border bg-background">
-                <Icon className="h-3.5 w-3.5 md:h-4 md:w-4 text-muted-foreground" />
-              </div>
+              <Icon className="h-4 w-4 text-accent" />
               <div className="flex-1">
                 <p className="text-xs md:text-sm font-medium text-foreground leading-snug">
                   {item.title}
@@ -118,7 +112,7 @@ function Hero() {
               </div>
               {item.tag && (
                 <span
-                  className={`shrink-0 w-fit rounded border px-1.5 py-0.5 text-[9px] md:text-[10px] tracking-[0.08em] ${tagStyles[item.tagVariant]}`}
+                  className={`shrink-0 w-fit text-[9px] md:text-[10px] uppercase tracking-[0.08em] ${tagStyles[item.tagVariant]}`}
                 >
                   {item.tag}
                 </span>

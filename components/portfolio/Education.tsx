@@ -3,17 +3,17 @@ import { Reveal } from "./visuals";
 
 function Education() {
   return (
-    <section id="education" className="px-4 sm:px-6 py-15 md:py-28">
+    <section id="education" className="scroll-mt-24 px-4 sm:px-6 py-12 md:py-16">
       <div className="mx-auto max-w-6xl">
         <SectionLabel
-          kicker="06 · Education"
-          title="Formally trained, self-driven beyond it."
+          kicker="Education"
+          title="Computer science degree and selected coursework."
         />
 
         <div className="grid gap-4 md:grid-cols-[2fr_1fr]">
           {/* Degree card */}
           <Reveal>
-            <div className="h-full rounded-2xl border border-border bg-surface/40 p-6 sm:p-8 md:p-10">
+            <div className="h-full border-y border-border py-6 sm:py-8">
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
                   <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">
@@ -31,9 +31,9 @@ function Education() {
                 </div>
 
                 {/* CGPA badge */}
-                <div className="rounded-2xl border border-border bg-background px-4 sm:px-5 py-3 text-center">
+                <div className="border-l border-border px-4 sm:px-5 py-3 text-right">
                   <div className="font-display text-2xl sm:text-3xl tracking-tight">
-                    9.27
+                    8.39
                   </div>
                   <div className="mt-0.5 text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
                     CGPA
@@ -44,12 +44,12 @@ function Education() {
                 </div>
               </div>
 
-              <div className="my-6 sm:my-7 h-px bg-border/60" />
+              <div className="my-6 h-px bg-border/60" />
 
               <div className="text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
                 Core coursework
               </div>
-              <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
+              <div className="mt-3 flex flex-wrap gap-2">
                 {[
                   "Data Structures & Algorithms",
                   "Database Management",
@@ -78,7 +78,7 @@ function Education() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="flex flex-1 flex-col justify-between rounded-2xl border border-border bg-surface/40 p-5 sm:p-7 transition-colors hover:bg-surface/70"
+                  className="flex flex-1 flex-col justify-between border-t border-border py-5"
                 >
                   <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
                     {item.note}

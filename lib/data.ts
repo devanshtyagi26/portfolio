@@ -18,8 +18,8 @@ const TIMELINE = [
   },
   {
     year: "Apr. 2026",
-    title: "Manuscript under review",
-    detail: "Submitted to npj Computational Materials.",
+    title: "Manuscript accepted",
+    detail: "Accepted by Scientific Reports; publication pending.",
   },
 ];
 
@@ -30,7 +30,7 @@ const PROJECTS = [
     blurb:
       "Full-stack materials informatics platform for real-time electronic bandgap prediction using a two-stage XGBoost hurdle framework with conformal uncertainty quantification.",
     points: [
-      "Research manuscript under peer review at npj Computational Materials proposing a hybrid XGBoost-ensemble architecture for bandgap prediction in inorganic crystals.",
+      "Research manuscript accepted at Scientific Reports proposing a hybrid XGBoost-ensemble architecture for bandgap prediction in inorganic crystals.",
       "GPU-accelerated pipeline (RAPIDS cuDF) over ~200k Materials Project entries with a two-stage classifier–regressor achieving global MAE of 0.2336 eV and R² of 0.8945.",
       "Production deployment with Next.js (Netlify), FastAPI + ONNX inference (Render), MongoDB Atlas, and Upstash Redis rate limiting.",
     ],
@@ -51,7 +51,7 @@ const PROJECTS = [
     name: "Delhi-NCR Air Quality Analysis",
     flagship: false,
     blurb:
-      "Exploratory data analysis and time-series visualization of a decade of NASA Giovanni satellite data to track Delhi-NCR's shifting pollutant landscape.",
+      "Exploratory analysis and time-series visualization of a decade of NASA Giovanni satellite data for Delhi-NCR.",
     points: [
       "Improved data consistency by 70% through advanced preprocessing on large-scale multi-year environmental datasets.",
       "Identified a 15% decrease in CO and 20% increase in NOx emissions via time-series forecasting across 10 years of satellite observations.",
@@ -67,7 +67,7 @@ const PROJECTS = [
       "Full-stack movie recommendation platform powered by a custom ML model serving personalized picks in real time.",
     points: [
       "Built a custom ML recommendation model improving content relevance and personalization by 30%.",
-      "Deployed RESTful APIs via FastAPI delivering real-time recommendations with sub-second response times.",
+      "Deployed FastAPI REST endpoints that return real-time recommendations in under one second.",
     ],
     stack: ["Python", "FastAPI", "Scikit-learn", "Next.js"],
     demo: "https://popcornpickapp.devanshtyagi.app/",
@@ -78,7 +78,7 @@ const PROJECTS = [
     name: "PingDot",
     flagship: false,
     blurb:
-      "Minimalist always-on-top Windows utility that pulses a single dot when a chosen WhatsApp contact messages you — no notifications, no popups.",
+      "Always-on-top Windows utility that pulses a dot when a chosen WhatsApp contact sends a message. It shows no notifications or popups.",
     points: [
       "Built a frameless, transparent, click-through Electron overlay that floats above all windows including fullscreen apps.",
       "Polled WhatsApp Web's DOM via a preload script every 2.5s to detect unread badges without Puppeteer or any external Chromium dependency.",
@@ -92,11 +92,11 @@ const PROJECTS = [
     name: "Perceptron Playground",
     flagship: false,
     blurb:
-      "Interactive browser-based visualizer for a single-layer perceptron, demonstrating real-time weight updates and decision boundary convergence.",
+      "Browser-based visualizer for a single-layer perceptron. It shows weight updates and decision boundary changes in real time.",
     points: [
       "Visualized real-time weight updates and decision boundary shifts to build intuition around linear classifier convergence.",
       "Achieved 100% classification accuracy on linearly separable datasets with incremental perceptron training.",
-      "Designed an interactive dashboard with sliders and input fields for learning rate, point count, and target line, cutting model tuning time by 20%.",
+      "Added sliders and input fields for learning rate, point count, and target line. The dashboard cut model tuning time by 20%.",
     ],
     stack: ["JavaScript", "HTML", "CSS"],
     demo: "https://perceptronplayground.devanshtyagi.app/",
@@ -108,10 +108,10 @@ const PROJECTS = [
     name: "MNISTic",
     flagship: false,
     blurb:
-      "Handwritten digit predictor powered by a deep learning model trained on MNIST, with real-time canvas-based inference in the browser.",
+      "Handwritten digit predictor that runs a deep learning model in the browser using canvas input.",
     points: [
       "Trained a CNN on the MNIST dataset achieving 98%+ validation accuracy.",
-      "Enabled real-time predictions from a freehand canvas input, making the classification process 70% faster.",
+      "Added freehand canvas input and real-time predictions. The classification process is 70% faster.",
     ],
     stack: ["Python", "TensorFlow", "Keras", "JavaScript", "HTML", "CSS"],
     demo: "https://mnistic.devanshtyagi.app/",
@@ -123,9 +123,9 @@ const PROJECTS = [
     name: "Neuro XOR",
     flagship: false,
     blurb:
-      "Interactive 2D and 3D visualization of an XOR neural network, with custom backpropagation built from scratch and real-time WebGL rendering.",
+      "2D and 3D visualization of an XOR neural network, with custom backpropagation and real-time WebGL rendering.",
     points: [
-      "Implemented a neural network with custom backpropagation and activation functions from scratch — no ML libraries.",
+      "Implemented a neural network with custom backpropagation and activation functions. It uses no ML libraries.",
       "Rendered real-time 2D and 3D decision boundary visualizations using WebGL as the network trains.",
       "Exposed learning rate, epoch, and weight controls to let users interactively observe how non-linear XOR separation emerges.",
     ],
@@ -154,10 +154,10 @@ const PROJECTS = [
     name: "MoodLens",
     flagship: false,
     blurb:
-      "Emotion detection and mood tracking platform with personalized emotional insights and a comprehensive SRS-backed design.",
+      "Emotion detection and mood tracking platform with an authored Software Requirements Specification.",
     points: [
       "Conceptualized and authored full Software Requirements Specification (SRS) documentation prior to development.",
-      "Built an intuitive mood tracking interface delivering personalized emotional insights to users.",
+      "Built a mood tracking interface that records check-ins and displays emotional trends.",
     ],
     stack: ["React", "Python", "FastAPI"],
     demo: "https://emotionrecognitionprototype.web.app/Picture%20Click/index.html",
@@ -168,11 +168,11 @@ const PROJECTS = [
     name: "TixMojo",
     flagship: false,
     blurb:
-      "Full-featured event ticketing platform built on the MERN stack with a modern, fully responsive UI.",
+      "Event ticketing platform built on the MERN stack with a responsive React interface.",
     points: [
       "Built end-to-end ticketing functionality including event browsing, seat selection, and booking management.",
       "Developed a RESTful backend with Express.js and MongoDB to handle events, users, and transactions.",
-      "Designed a responsive React frontend for a seamless experience across desktop and mobile.",
+      "Designed a responsive React frontend for desktop and mobile screens.",
     ],
     stack: ["MongoDB", "Express.js", "React", "Node.js"],
     demo: "https://tixmojo.com",
@@ -183,7 +183,7 @@ const PROJECTS = [
     name: "TEDx Ramanujan College",
     flagship: false,
     blurb:
-      "Official TEDx event website with dynamic content management and a fully integrated registration system.",
+      "Official TEDx event website with dynamic content and a PHP/MySQL registration system.",
     points: [
       "Built and deployed a fully responsive event website with dynamic content management.",
       "Engineered a registration system backed by PHP and MySQL to handle attendee data and submissions.",
@@ -219,7 +219,7 @@ const RESEARCH_PIPELINE = [
   },
   {
     step: "Dataset",
-    text: "Curated subset of the Materials Project (>140k entries).",
+    text: "Subset of the Materials Project with more than 140k entries.",
   },
   {
     step: "Features",
@@ -235,7 +235,7 @@ const RESEARCH_PIPELINE = [
   },
   {
     step: "Publish",
-    text: "Manuscript under review at npj Computational Materials.",
+    text: "Manuscript accepted at Scientific Reports; publication pending.",
   },
 ];
 
@@ -244,7 +244,65 @@ type SkillCategory = { group: string; items: SkillItem[] };
 
 const SKILLS: SkillCategory[] = [
   {
-    group: "Data & Analytics",
+    group: "Languages",
+    items: [
+      {
+        name: "Python",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+      },
+      {
+        name: "C",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg",
+      },
+      {
+        name: "C++",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
+      },
+      {
+        name: "TypeScript",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+      },
+      {
+        name: "JavaScript",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+      },
+      {
+        name: "SQL",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+      },
+    ],
+  },
+  {
+    group: "ML & Research",
+    items: [
+      {
+        name: "PyTorch",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg",
+      },
+      {
+        name: "XGBoost",
+        logo: null,
+      },
+      {
+        name: "scikit-learn",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg",
+      },
+      {
+        name: "HuggingFace",
+        logo: "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+      },
+      {
+        name: "TensorFlow",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg",
+      },
+      {
+        name: "OpenCV",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg",
+      },
+    ],
+  },
+  {
+    group: "Data & Scientific Computing",
     items: [
       {
         name: "Pandas",
@@ -259,33 +317,29 @@ const SKILLS: SkillCategory[] = [
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg",
       },
       {
-        name: "Optimization",
+        name: "GeoPandas",
         logo: null,
       },
       {
-        name: "SQL",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+        name: "RAPIDS (cuDF)",
+        logo: null,
       },
       {
-        name: "Microsoft Excel",
-        logo: "https://static.cdnlogo.com/logos/m/96/microsoft-excel.png",
+        name: "ONNX",
+        logo: null,
       },
     ],
   },
   {
-    group: "Development",
+    group: "Full-Stack & Databases",
     items: [
       {
-        name: "TypeScript",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+        name: "Next.js",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
       },
       {
         name: "React",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-      },
-      {
-        name: "Next.js",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
       },
       {
         name: "Node.js",
@@ -294,14 +348,6 @@ const SKILLS: SkillCategory[] = [
       {
         name: "Express",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
-      },
-      {
-        name: "GraphQL",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
-      },
-      {
-        name: "MySQL",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
       },
       {
         name: "MongoDB",
@@ -316,46 +362,8 @@ const SKILLS: SkillCategory[] = [
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
       },
       {
-        name: "REST APIs",
-        logo: null,
-      },
-    ],
-  },
-  {
-    group: "ML & Deep Learning",
-    items: [
-      {
-        name: "PyTorch",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg",
-      },
-      {
-        name: "TensorFlow",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg",
-      },
-      {
-        name: "scikit-learn",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg",
-      },
-      {
-        name: "CNNs",
-        logo: null,
-      },
-      {
-        name: "OpenCV",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg",
-      },
-
-      {
-        name: "HuggingFace",
-        logo: "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
-      },
-      {
-        name: "Keras",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg",
-      },
-      {
-        name: "XGBoost",
-        logo: null,
+        name: "GraphQL",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
       },
     ],
   },
@@ -384,23 +392,6 @@ const SKILLS: SkillCategory[] = [
       },
     ],
   },
-  {
-    group: "Programming",
-    items: [
-      {
-        name: "Python",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
-      },
-      {
-        name: "JavaScript",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
-      },
-      {
-        name: "C++",
-        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
-      },
-    ],
-  },
 ];
 
 const NAV = [
@@ -409,34 +400,34 @@ const NAV = [
   // { href: "#research", label: "Research" },
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
+  // { href: "#contact", label: "Contact" },
 ];
 
 const ACHIEVEMENTS = [
   {
     icon: Trophy,
     title: "Ranked 1st in cohort",
-    subtitle: "Computer Science · Final year",
+    subtitle: "Computer Science · 2026",
     tag: "Top of class",
     tagVariant: "info",
   },
   {
     icon: FileText,
     title: "Research publication",
-    subtitle: "npj Computational Materials · 2026",
-    tag: "Under review",
-    tagVariant: "warning",
+    subtitle: "Scientific Reports · 2026",
+    tag: "Accepted",
+    tagVariant: "success",
   },
   {
     icon: Rocket,
     title: `${projectLength}+ projects shipped`,
-    subtitle: `${mlLength} ML models in real-world usage`,
+    subtitle: `${mlLength} ML and full-stack projects`,
     tag: "Production",
     tagVariant: "success",
   },
   {
     icon: Star,
-    title: "9.27 CGPA",
+    title: "8.39 CGPA",
     subtitle: "Consistent academic excellence",
     tag: "Top of class",
     tagVariant: "info",
@@ -450,8 +441,7 @@ const EXPERIENCE = [
     duration: "Feb. 2025 – Apr. 2025",
     description: [
       "Rebuilt legacy ticketing systems end-to-end using the MERN stack.",
-      "Reduced page load times significantly through targeted frontend optimization.",
-      "Improved frontend rendering performance by restructuring component hierarchies and data fetching.",
+      "Reduced page load times by restructuring component hierarchies and data fetching.",
       "Improved database efficiency through schema redesign and strategic indexing.",
     ],
   },

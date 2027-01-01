@@ -22,7 +22,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Devansh Tyagi | Software Engineer",
   description:
-    "Software Engineer specializing in building scalable web applications and APIs.",
+    "Software engineer working in machine learning, computational research, and full-stack development.",
 };
 
 export default function RootLayout({

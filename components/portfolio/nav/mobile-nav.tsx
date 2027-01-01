@@ -27,7 +27,7 @@ export function MobileNav() {
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetTrigger
           aria-label="Open menu"
-          className="p-2 rounded-md hover:bg-accent transition-colors"
+          className="p-2 rounded-full hover:bg-accent transition-colors"
         >
           <Menu className="h-5 w-5" />
         </SheetTrigger>
@@ -47,7 +47,7 @@ export function MobileNav() {
             <button
               onClick={() => setOpen(false)}
               aria-label="Close menu"
-              className="p-1.5 rounded-md hover:bg-accent transition-colors"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full hover:bg-accent transition-colors"
             >
               <X className="h-4 w-4" />
             </button>
@@ -67,7 +67,7 @@ export function MobileNav() {
                       href={href}
                       onClick={() => setOpen(false)}
                       className={cn(
-                        "flex items-center justify-between px-3 py-2 rounded-md text-sm font-medium transition-colors",
+                        "flex items-center justify-between px-3 py-2 rounded-full text-sm font-medium transition-colors",
                         isActive
                           ? "bg-primary text-primary-foreground"
                           : "text-muted-foreground hover:text-foreground hover:bg-accent",
@@ -84,9 +84,9 @@ export function MobileNav() {
             </ul>
             <a
               href="#contact"
-              className="group mt-3 inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-surface-hover"
+              className="group mt-3 inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-surface-hover"
             >
-              Get in touch
+              Contact
               <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
           </nav>

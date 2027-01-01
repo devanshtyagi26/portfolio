@@ -12,14 +12,14 @@ function SectionLabel({
   fullWidth?: boolean;
 }) {
   return (
-    <div className={`mb-10 sm:mb-14 ${fullWidth ? "w-full" : "max-w-3xl"}`}>
+    <div className={`mb-8 sm:mb-12 ${fullWidth ? "w-full" : "max-w-3xl"}`}>
       <Reveal>
         <div className="font-mono text-xs uppercase tracking-[0.25em] text-accent">
           {kicker}
         </div>
       </Reveal>
       <Reveal delay={0.05}>
-        <h2 className="font-display mt-4 text-balance text-3xl tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
+        <h2 className="font-display mt-4 text-balance text-3xl leading-[1.05] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
           {title}
         </h2>
       </Reveal>
