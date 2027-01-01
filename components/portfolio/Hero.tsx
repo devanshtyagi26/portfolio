@@ -81,7 +81,7 @@ function Hero() {
         {/* Right: portrait */}
         <Reveal
           delay={0.15}
-          className="flex justify-center items-center relative h-52 sm:h-60 lg:h-72"
+          className="flex justify-center items-center relative h-64 sm:h-72 lg:h-96 lg:scale-150"
         >
           <div className="group absolute z-10 h-32 w-32 sm:h-40 sm:w-40 lg:h-52 lg:w-52">
             <span
