@@ -46,9 +46,8 @@ function Hero() {
 
           <Reveal delay={0.2}>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Final-year CS student working in AI/ML, full-stack engineering,
-              and computational research. I build and test machine learning
-              systems on real datasets.
+              CS graduate working at the intersection of applied machine
+              learning, scientific computing, and production ML systems.
             </p>
           </Reveal>
 

@@ -14,9 +14,8 @@ function About() {
           />
           <Reveal>
             <p className="max-w-prose text-base leading-relaxed text-muted-foreground sm:text-lg">
-              A curiosity-driven engineer becoming a researcher. The
-              questions I cared about stopped being about features and
-              started being about why models behave the way they do.
+              An ML engineer and researcher focused on model behavior,
+              uncertainty quantification, and scientific machine learning.
             </p>
           </Reveal>
         </div>

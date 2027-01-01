@@ -95,8 +95,8 @@ const PROJECTS = [
       "Browser-based visualizer for a single-layer perceptron. It shows weight updates and decision boundary changes in real time.",
     points: [
       "Visualized real-time weight updates and decision boundary shifts to build intuition around linear classifier convergence.",
-      "Achieved 100% classification accuracy on linearly separable datasets with incremental perceptron training.",
-      "Added sliders and input fields for learning rate, point count, and target line. The dashboard cut model tuning time by 20%.",
+      "Explored how incremental perceptron training classifies linearly separable datasets through live visual feedback.",
+      "Added interactive controls for learning rate, point count, and target line so learners can see how each affects the decision boundary.",
     ],
     stack: ["JavaScript", "HTML", "CSS"],
     demo: "https://perceptronplayground.devanshtyagi.app/",

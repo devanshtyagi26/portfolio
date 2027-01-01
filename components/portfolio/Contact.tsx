@@ -39,7 +39,7 @@ function Contact() {
             data-scroll-node
             className="font-mono text-xs uppercase tracking-[0.25em] text-accent"
           >
-            07 · Contact
+            Contact
           </div>
         </Reveal>
 
