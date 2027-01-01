@@ -70,7 +70,7 @@ export default function RootLayout({
             className="pointer-events-none fixed inset-0 z-0 opacity-45 bg-size-[72px_72px] dark:opacity-35"
           />
           <div className="relative z-10">
-            <AmbientBackground />
+            {/* <AmbientBackground /> */}
             <Nav />
             {children}
             <Footer />

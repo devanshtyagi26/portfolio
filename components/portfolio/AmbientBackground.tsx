@@ -41,9 +41,9 @@ function mulberry32(seed: number) {
 
 const VBW = 1600;
 const VBH = 1000;
-const ACCENT = "#10B981"; // deep emerald
+const ACCENT = "#00A896";
 const PRIMARY_LINE =
-  "M -120 640 C 180 520, 310 250, 560 330 S 860 720, 1110 500 S 1380 210, 1720 360";
+  "M 720 820 C 920 720, 980 420, 1190 500 S 1440 760, 1710 420";
 const SCROLL_NODE_SELECTOR = "[data-scroll-node]";
 
 function buildScene() {
@@ -52,22 +52,22 @@ function buildScene() {
   const nodes: Node[] = [];
 
   // Generate organic curved paths that traverse the viewport
-  const PATH_COUNT = 14;
+  const PATH_COUNT = 10;
   for (let i = 0; i < PATH_COUNT; i++) {
     const startSide = Math.floor(rand() * 4);
     let p: Pt;
     switch (startSide) {
       case 0:
-        p = { x: rand() * VBW, y: -20 };
+        p = { x: 700 + rand() * (VBW - 700), y: -20 };
         break;
       case 1:
         p = { x: VBW + 20, y: rand() * VBH };
         break;
       case 2:
-        p = { x: rand() * VBW, y: VBH + 20 };
+        p = { x: 700 + rand() * (VBW - 700), y: VBH + 20 };
         break;
       default:
-        p = { x: -20, y: rand() * VBH };
+        p = { x: 700, y: rand() * VBH };
     }
     const points: Pt[] = [p];
     const segs = 4 + Math.floor(rand() * 4);
@@ -76,7 +76,7 @@ function buildScene() {
       const angle = rand() * Math.PI * 2;
       const dist = 180 + rand() * 260;
       points.push({
-        x: Math.max(-40, Math.min(VBW + 40, last.x + Math.cos(angle) * dist)),
+        x: Math.max(660, Math.min(VBW + 40, last.x + Math.cos(angle) * dist)),
         y: Math.max(-40, Math.min(VBH + 40, last.y + Math.sin(angle) * dist)),
       });
     }
@@ -113,8 +113,8 @@ function buildScene() {
   }
 
   // A few extra straight "circuit" traces for variety
-  for (let i = 0; i < 6; i++) {
-    const x1 = rand() * VBW;
+  for (let i = 0; i < 4; i++) {
+    const x1 = 700 + rand() * (VBW - 700);
     const y1 = rand() * VBH;
     const horiz = rand() < 0.5;
     const len = 120 + rand() * 240;
@@ -323,10 +323,9 @@ export function AmbientBackground() {
       <div
         ref={rootRef}
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
+        className="pointer-events-none fixed inset-0 z-0 overflow-hidden opacity-[0.06] dark:opacity-[0.16]"
         style={
           {
-            opacity: 0.24,
             "--trace-speed": 1,
             contain: "strict",
           } as CSSProperties & { "--trace-speed": number }
@@ -440,7 +439,7 @@ export function AmbientBackground() {
       <div
         ref={scrollTraceRef}
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 z-0 overflow-hidden opacity-85"
+        className="pointer-events-none absolute inset-x-0 top-0 z-0 overflow-hidden opacity-30 dark:opacity-70"
       >
         <svg
           ref={scrollSvgRef}
@@ -456,10 +455,10 @@ export function AmbientBackground() {
               y1="0"
               y2="1"
             >
-              <stop offset="0%" stopColor="#10B981" stopOpacity="0" />
-              <stop offset="16%" stopColor="#10B981" stopOpacity="0.72" />
-              <stop offset="58%" stopColor="#9D7CFF" stopOpacity="0.64" />
-              <stop offset="100%" stopColor="#F4C95D" stopOpacity="0.22" />
+              <stop offset="0%" stopColor="#005C53" stopOpacity="0" />
+              <stop offset="16%" stopColor="#00A896" stopOpacity="0.55" />
+              <stop offset="58%" stopColor="#00A896" stopOpacity="0.42" />
+              <stop offset="100%" stopColor="#005C53" stopOpacity="0.16" />
             </linearGradient>
             <filter
               id="scroll-trace-glow"

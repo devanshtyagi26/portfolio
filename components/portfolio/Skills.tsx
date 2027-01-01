@@ -17,7 +17,7 @@ function SkillEntry({ item }: { item: SkillItem }) {
           aria-hidden="true"
           className={`h-5 w-5 shrink-0 object-contain ${
             item.name === "Next.js" || item.name === "Express"
-              ? "brightness-0 invert"
+              ? "dark:brightness-0 dark:invert"
               : ""
           }`}
           onError={() => setLogoFailed(true)}

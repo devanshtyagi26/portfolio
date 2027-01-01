@@ -18,10 +18,10 @@ export function DesktopNav() {
             key={href}
             href={href}
             className={cn(
-              "px-3 py-1.5 rounded-full text-sm font-medium transition-colors",
+              "relative px-3 py-1.5 rounded-full text-sm font-medium transition-colors duration-200 ease-out after:absolute after:bottom-1.5 after:left-3 after:h-px after:w-[calc(100%-1.5rem)] after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-200 after:ease-out hover:after:scale-x-100",
               isActive
                 ? "bg-primary text-primary-foreground"
-                : "text-muted-foreground hover:text-foreground hover:bg-accent",
+                : "text-muted-foreground hover:text-foreground hover:bg-accent/10",
             )}
           >
             {label}
