@@ -1,6 +1,8 @@
 import { Trophy, FileText, Rocket, Star, Mail } from "lucide-react";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 
+const CURRENT_YEAR = new Date().getFullYear();
+
 export const PROFILE = {
   firstName: "Devansh",
   lastName: "Tyagi",
@@ -533,7 +535,7 @@ export const COPY = {
     description: PROFILE.metadataDescription,
   },
   hero: {
-    availability: "Available for AI/ML & Research · 2027",
+    availability: `${PROFILE.location} · Available for AI/ML & Research · ${CURRENT_YEAR}`,
     tagline: "I build machine learning systems and study how they behave.",
     description:
       "CS graduate working at the intersection of applied machine learning, scientific computing, and production ML systems.",
