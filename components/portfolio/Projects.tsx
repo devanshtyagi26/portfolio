@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import SectionLabel from "./SectionLabel";
 import { Reveal } from "./visuals";
-import { PROJECTS } from "@/lib/data";
+import { COPY, PROJECTS } from "@/lib/data";
 import { FaGithub } from "react-icons/fa";
 
 function Projects() {
@@ -22,9 +22,9 @@ function Projects() {
       <div className="mx-auto max-w-6xl">
         <SectionLabel
           data-scroll-node
-          kicker="Selected work"
-          title="Projects from research to deployment."
-          lead="A selection of work across research, machine learning, and full-stack development."
+          kicker={COPY.projects.kicker}
+          title={COPY.projects.title}
+          lead={COPY.projects.lead}
         />
 
         <div className="grid gap-4 sm:grid-cols-2 lg:gap-5">
@@ -41,7 +41,9 @@ function Projects() {
                   <div className="max-w-3xl">
                     <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
                       {String(idx + 1).padStart(2, "0")} /{" "}
-                      {p.isML ? "Machine learning" : "Engineering"}
+                      {p.isML
+                        ? COPY.projects.machineLearning
+                        : COPY.projects.engineering}
                     </div>
                     <h3 className="font-display mt-3 text-2xl leading-tight tracking-tight sm:text-3xl">
                       {p.name}
@@ -83,7 +85,7 @@ function Projects() {
                     {p.demo && (
                       <a
                         href={p.demo}
-                        aria-label={`Live demo of ${p.name}`}
+                        aria-label={COPY.projects.demoLabel(p.name)}
                         className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:border-foreground/30 hover:bg-background hover:text-foreground"
                       >
                         <ExternalLink className="h-3.5 w-3.5" />
@@ -92,7 +94,7 @@ function Projects() {
                     {p.repo && (
                       <a
                         href={p.repo}
-                        aria-label={`GitHub repository for ${p.name}`}
+                        aria-label={COPY.projects.repositoryLabel(p.name)}
                         className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:border-foreground/30 hover:bg-background hover:text-foreground"
                       >
                         <FaGithub className="h-3.5 w-3.5" />
@@ -119,8 +121,8 @@ function Projects() {
                   }`}
                 />
                 {expanded
-                  ? "Show less"
-                  : `View ${hiddenCount} more project${hiddenCount !== 1 ? "s" : ""}`}
+                  ? COPY.projects.showLess
+                  : COPY.projects.viewMore(hiddenCount)}
               </button>
             </div>
           </Reveal>

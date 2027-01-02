@@ -3,7 +3,7 @@
 import { useState } from "react";
 import SectionLabel from "./SectionLabel";
 import { Reveal } from "./visuals";
-import { SKILLS, SkillItem } from "@/lib/data";
+import { COPY, SKILLS, SkillItem } from "@/lib/data";
 
 function SkillEntry({ item }: { item: SkillItem }) {
   const [logoFailed, setLogoFailed] = useState(false);
@@ -36,7 +36,10 @@ function Skills() {
   return (
     <section id="skills" className="scroll-mt-24 px-4 sm:px-6 py-12 md:py-16">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel kicker="Toolkit" title="Technologies I work with." />
+        <SectionLabel
+          kicker={COPY.skills.kicker}
+          title={COPY.skills.title}
+        />
         <div data-scroll-node className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
           {SKILLS.map((cat, i) => (
             <Reveal

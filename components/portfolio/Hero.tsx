@@ -1,6 +1,6 @@
 import { ArrowRight, ArrowUpRight, Download } from "lucide-react";
 import { Reveal, NeuralVisual } from "./visuals";
-import { ACHIEVEMENTS, TagVariant } from "@/lib/data";
+import { ACHIEVEMENTS, COPY, PROFILE, TagVariant } from "@/lib/data";
 import image from "../../public/profile.jpg";
 
 function Hero() {
@@ -26,28 +26,27 @@ function Hero() {
               className="inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.16em] text-muted-foreground"
             >
               <span className="h-px w-8 bg-accent" />
-              Available for AI/ML & Research · 2027
+              {COPY.hero.availability}
             </div>
           </Reveal>
 
           <Reveal delay={0.05}>
             <h1 className="font-display mt-4 text-balance text-5xl leading-[0.92] tracking-tight sm:text-6xl md:text-7xl lg:text-[6rem]">
-              Devansh
+              {PROFILE.firstName}
               <br />
-              Tyagi<span className="text-accent">.</span>
+              {PROFILE.lastName}<span className="text-accent">.</span>
             </h1>
           </Reveal>
 
           <Reveal delay={0.12}>
             <p className="font-display mt-4 max-w-xl text-balance text-xl italic text-muted-foreground sm:text-2xl md:text-3xl">
-              I build machine learning systems and study how they behave.
+              {COPY.hero.tagline}
             </p>
           </Reveal>
 
           <Reveal delay={0.2}>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              CS graduate working at the intersection of applied machine
-              learning, scientific computing, and production ML systems.
+              {COPY.hero.description}
             </p>
           </Reveal>
 
@@ -57,21 +56,21 @@ function Hero() {
                 href="#projects"
                 className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-[transform,color,background-color] duration-200 ease-out hover:scale-[1.02] hover:bg-foreground/90 active:scale-[0.98]"
               >
-                View projects <ArrowUpRight className="h-4 w-4" />
+                {COPY.hero.viewProjects} <ArrowUpRight className="h-4 w-4" />
               </a>
 
               <a
-                href="/Devansh_Tyagi_Resume.pdf"
-                download="Devansh_Tyagi_Resume.pdf"
+                href={`/${PROFILE.resumeFileName}`}
+                download={PROFILE.resumeFileName}
                 className="group inline-flex min-h-11 items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-medium text-foreground transition-[transform,color,background-color,border-color] duration-200 ease-out hover:scale-[1.02] hover:border-foreground/30 hover:bg-surface active:scale-[0.98]"
               >
-                <Download className="h-4 w-4" /> Resume
+                <Download className="h-4 w-4" /> {COPY.hero.resume}
               </a>
               <a
                 href="#contact"
                 className="inline-flex min-h-11 items-center gap-2 px-3 py-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
               >
-                Contact me <ArrowRight className="h-4 w-4" />
+                {COPY.hero.contactMe} <ArrowRight className="h-4 w-4" />
               </a>
             </div>
           </Reveal>
@@ -89,7 +88,7 @@ function Hero() {
             />
             <img
               src={image.src}
-              alt="Profile picture of Devansh Tyagi"
+              alt={COPY.hero.portraitAlt}
               className="relative h-full w-full rounded-full border border-foreground/15 object-cover"
             />
           </div>

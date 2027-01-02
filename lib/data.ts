@@ -1,25 +1,119 @@
-import { Trophy, FileText, Rocket, Star } from "lucide-react";
+import { Trophy, FileText, Rocket, Star, Mail } from "lucide-react";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+
+export const PROFILE = {
+  firstName: "Devansh",
+  lastName: "Tyagi",
+  location: "New Delhi, India",
+  role: "Software Engineer",
+  resumeFileName: "Devansh_Tyagi_Resume.pdf",
+  metadataDescription:
+    "Software engineer working in machine learning, computational research, and full-stack development.",
+};
+
+export const EDUCATION = {
+  period: { start: "2022", end: "2026" },
+  college: "Ramanujan College",
+  university: "University of Delhi",
+  degree: "B.Sc. (Hons.)",
+  field: "Computer Science",
+  cgpa: "8.39",
+  cgpaLabel: "CGPA",
+  distinction: "Top of class",
+  coursework: [
+    "Data Structures & Algorithms",
+    "Database Management",
+    "Linear Algebra",
+    "Multivariate Calculus",
+    "Operating Systems",
+    "Computer Networks",
+  ],
+  schoolResults: [
+    { label: "Class X", score: "94.4%", note: "School topper", board: "CBSE" },
+    { label: "Class XII", score: "93%", note: "School topper", board: "CBSE" },
+  ],
+};
+
+export const CONTACT_EMAIL = "tyagidevansh3@gmail.com";
+
+const EXPERIENCE = [
+  {
+    company: "LOUDER",
+    role: "Full Stack Developer",
+    duration: "Feb. 2025 – Apr. 2025",
+    description: [
+      "Rebuilt legacy ticketing systems end-to-end using the MERN stack.",
+      "Reduced page load times by restructuring component hierarchies and data fetching.",
+      "Improved database efficiency through schema redesign and strategic indexing.",
+    ],
+  },
+];
+
+const RESEARCH_DATASET_SIZE = "200,487";
+const RESEARCH_ACCEPTANCE_DETAIL =
+  "Accepted by Scientific Reports; publication pending.";
+
+export const RESEARCH = {
+  initiatedAt: "Aug. 2025",
+  acceptedAt: { month: "Sept.", year: "2026" },
+  datasetSize: RESEARCH_DATASET_SIZE,
+  title:
+    "Hybrid Machine Learning Framework for Predicting Electronic Bandgaps in Inorganic Crystals",
+  status: "First-author manuscript · accepted",
+  timelineTitle: "Materials Science Research initiated",
+  timelineDetail: "Hybrid XGBoost ensemble for electronic bandgap prediction.",
+  summary:
+    "A reproducible pipeline that combines composition-aware features with a stacked ensemble to predict electronic bandgaps across hundreds of thousands of crystals. It also serves predictions through a production API.",
+  topics: ["Materials Informatics", "Scientific ML", "Computational Discovery"],
+  acceptanceDetail: RESEARCH_ACCEPTANCE_DETAIL,
+  pipeline: [
+    {
+      step: "Problem",
+      text: "Predict PBE bandgaps of inorganic crystals when 52.2% of the data is zero (metals).",
+    },
+    {
+      step: "Dataset",
+      text: `${RESEARCH_DATASET_SIZE} inorganic crystalline materials from the Materials Project.`,
+    },
+    {
+      step: "Features",
+      text: "86 compositional, structural, thermodynamic, magnetic and oxidation-state descriptors.",
+    },
+    {
+      step: "Models",
+      text: "XGBoost metal/nonmetal classifier, then a five-member XGBoost ensemble regressor.",
+    },
+    {
+      step: "Deploy",
+      text: "FastAPI · Redis · Next.js, real-time inference endpoint.",
+    },
+    {
+      step: "Publish",
+      text: RESEARCH_ACCEPTANCE_DETAIL,
+    },
+  ],
+};
 
 const TIMELINE = [
   {
-    year: "2022 – 2026",
-    title: "B.Sc. (Hons.) Computer Science",
-    detail: "Ramanujan College, University of Delhi.",
+    year: `${EDUCATION.period.start} – ${EDUCATION.period.end}`,
+    title: `${EDUCATION.degree} ${EDUCATION.field}`,
+    detail: `${EDUCATION.college}, ${EDUCATION.university}.`,
   },
   {
-    year: "Feb. 2025 – Apr. 2025",
-    title: "Full Stack Developer at LOUDER",
-    detail: "Rebuilt legacy ticketing systems with the MERN stack.",
+    year: EXPERIENCE[0].duration,
+    title: `${EXPERIENCE[0].role} at ${EXPERIENCE[0].company}`,
+    detail: EXPERIENCE[0].description[0],
   },
   {
-    year: "Aug. 2025",
-    title: "Materials Science Research initiated",
-    detail: "Hybrid XGBoost ensemble for electronic bandgap prediction.",
+    year: RESEARCH.initiatedAt,
+    title: RESEARCH.timelineTitle,
+    detail: RESEARCH.timelineDetail,
   },
   {
-    year: "Apr. 2026",
+    year: `${RESEARCH.acceptedAt.month} ${RESEARCH.acceptedAt.year}`,
     title: "Manuscript accepted",
-    detail: "Accepted by Scientific Reports; publication pending.",
+    detail: RESEARCH.acceptanceDetail,
   },
 ];
 
@@ -28,11 +122,11 @@ const PROJECTS = [
     name: "CrystaLogiX - Materials Informatics Platform",
     flagship: true,
     blurb:
-      "Full-stack materials informatics platform for real-time electronic bandgap prediction using a two-stage XGBoost hurdle framework with conformal uncertainty quantification.",
+      "Full-stack materials informatics platform for electronic bandgap prediction using a two-stage XGBoost hurdle framework with conformal uncertainty quantification.",
     points: [
-      "Research manuscript accepted at Scientific Reports proposing a hybrid XGBoost-ensemble architecture for bandgap prediction in inorganic crystals.",
-      "GPU-accelerated pipeline (RAPIDS cuDF) over ~200k Materials Project entries with a two-stage classifier–regressor achieving global MAE of 0.2336 eV and R² of 0.8945.",
-      "Production deployment with Next.js (Netlify), FastAPI + ONNX inference (Render), MongoDB Atlas, and Upstash Redis rate limiting.",
+      "Designed a two-stage hurdle model for zero-inflated bandgap data: an XGBoost metal/nonmetal classifier followed by a five-member XGBoost ensemble regressor for nonmetals.",
+      `Achieved a full-pipeline MAE of 0.2447 eV and R² of 0.8879 on a held-out test set, using a corpus of ${RESEARCH.datasetSize} Materials Project entries (PBE bandgaps).`,
+      "Deployed with Next.js (Netlify), FastAPI + ONNX inference (Render), MongoDB Atlas, and Upstash Redis rate limiting.",
     ],
     stack: [
       "Python",
@@ -212,33 +306,7 @@ const PROJECTS = [
 const projectLength = PROJECTS.length;
 const mlLength = PROJECTS.filter((p) => p.isML).length;
 
-const RESEARCH_PIPELINE = [
-  {
-    step: "Problem",
-    text: "Predict electronic bandgaps across inorganic crystals at scale.",
-  },
-  {
-    step: "Dataset",
-    text: "Subset of the Materials Project with more than 140k entries.",
-  },
-  {
-    step: "Features",
-    text: "GPU-accelerated composition, structural and electronic descriptors.",
-  },
-  {
-    step: "Models",
-    text: "Hybrid XGBoost ensemble with stacked meta-learner.",
-  },
-  {
-    step: "Deploy",
-    text: "FastAPI · Redis · Next.js, real-time inference endpoint.",
-  },
-  {
-    step: "Publish",
-    text: "Manuscript accepted at Scientific Reports; publication pending.",
-  },
-];
-
+const RESEARCH_PIPELINE = RESEARCH.pipeline;
 export type SkillItem = { name: string; logo: string | null };
 type SkillCategory = { group: string; items: SkillItem[] };
 
@@ -397,24 +465,22 @@ const SKILLS: SkillCategory[] = [
 const NAV = [
   { href: "#about", label: "About" },
   { href: "#projects", label: "Projects" },
-  // { href: "#research", label: "Research" },
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },
-  // { href: "#contact", label: "Contact" },
 ];
 
 const ACHIEVEMENTS = [
   {
     icon: Trophy,
     title: "Ranked 1st in cohort",
-    subtitle: "Computer Science · 2026",
-    tag: "Top of class",
+    subtitle: `${EDUCATION.field} · ${EDUCATION.period.end}`,
+    tag: EDUCATION.distinction,
     tagVariant: "info",
   },
   {
     icon: FileText,
     title: "Research publication",
-    subtitle: "Scientific Reports · 2026",
+    subtitle: `Scientific Reports · ${RESEARCH.acceptedAt.year}`,
     tag: "Accepted",
     tagVariant: "success",
   },
@@ -427,31 +493,126 @@ const ACHIEVEMENTS = [
   },
   {
     icon: Star,
-    title: "8.39 CGPA",
+    title: `${EDUCATION.cgpa} ${EDUCATION.cgpaLabel}`,
     subtitle: "Consistent academic excellence",
-    tag: "Top of class",
+    tag: EDUCATION.distinction,
     tagVariant: "info",
   },
 ] as const;
 
-const EXPERIENCE = [
+export const CONTACT_LINKS = [
   {
-    company: "LOUDER",
-    role: "Full Stack Developer",
-    duration: "Feb. 2025 – Apr. 2025",
-    description: [
-      "Rebuilt legacy ticketing systems end-to-end using the MERN stack.",
-      "Reduced page load times by restructuring component hierarchies and data fetching.",
-      "Improved database efficiency through schema redesign and strategic indexing.",
-    ],
+    icon: Mail,
+    label: "Email",
+    value: CONTACT_EMAIL,
+    href: `mailto:${CONTACT_EMAIL}`,
+  },
+  {
+    icon: FaLinkedinIn,
+    label: "LinkedIn",
+    value: "/in/tyagi-devansh",
+    href: "https://linkedin.com/in/tyagi-devansh",
+  },
+  {
+    icon: FaGithub,
+    label: "GitHub",
+    value: "@devanshtyagi26",
+    href: "https://github.com/devanshtyagi26",
+  },
+  {
+    icon: FileText,
+    label: "Resume",
+    value: "Download PDF",
+    href: `/${PROFILE.resumeFileName}`,
   },
 ];
+
+export const COPY = {
+  metadata: {
+    title: `${PROFILE.firstName} ${PROFILE.lastName} | ${PROFILE.role}`,
+    description: PROFILE.metadataDescription,
+  },
+  hero: {
+    availability: "Available for AI/ML & Research · 2027",
+    tagline: "I build machine learning systems and study how they behave.",
+    description:
+      "CS graduate working at the intersection of applied machine learning, scientific computing, and production ML systems.",
+    viewProjects: "View projects",
+    resume: "Resume",
+    contactMe: "Contact me",
+    portraitAlt: `Profile picture of ${PROFILE.firstName} ${PROFILE.lastName}`,
+  },
+  about: {
+    kicker: "About",
+    title: "I build and study machine learning systems.",
+    description:
+      "An ML engineer and researcher focused on model behavior, uncertainty quantification, and scientific machine learning.",
+  },
+  education: {
+    kicker: "Education",
+    title: "Computer science degree and selected coursework.",
+    courseworkLabel: "Core coursework",
+  },
+  projects: {
+    kicker: "Selected work",
+    title: "Projects from research to deployment.",
+    lead: "A selection of work across research, machine learning, and full-stack development.",
+    machineLearning: "Machine learning",
+    engineering: "Engineering",
+    viewMore: (count: number) =>
+      `View ${count} more project${count !== 1 ? "s" : ""}`,
+    showLess: "Show less",
+    demoLabel: (name: string) => `Live demo of ${name}`,
+    repositoryLabel: (name: string) => `GitHub repository for ${name}`,
+  },
+  research: {
+    kicker: "Research & Innovation",
+    sectionTitle: "Predicting electronic bandgaps in inorganic crystals.",
+    stepPrefix: "Step",
+  },
+  skills: {
+    kicker: "Toolkit",
+    title: "Technologies I work with.",
+  },
+  experience: {
+    kicker: "Experience",
+    title: "Full-stack development at LOUDER.",
+  },
+  contact: {
+    kicker: "Contact",
+    title: "Interested in research,",
+    titleSecondLine: "engineering, or a new problem?",
+    description:
+      "I'm open to research collaborations and AI/ML roles. Send me a message if you'd like to discuss a project or position.",
+    emailCta: "Email Devansh",
+  },
+  navigation: {
+    getInTouch: "Get in touch",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
+    heading: "Navigation",
+  },
+  theme: {
+    toggle: "Toggle theme",
+    light: "Light",
+    dark: "Dark",
+    system: "System",
+  },
+  common: {
+    close: "Close",
+  },
+  footer: {
+    copyright: "©",
+  },
+};
 
 export type TagVariant = "info" | "warning" | "success";
 
 export {
   TIMELINE,
   PROJECTS,
+  projectLength,
+  mlLength,
   RESEARCH_PIPELINE,
   SKILLS,
   NAV,

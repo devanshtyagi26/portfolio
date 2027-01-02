@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { NAV } from "@/lib/data";
+import { COPY, NAV } from "@/lib/data";
 import { ArrowUpRight } from "lucide-react";
 
 export function DesktopNav() {
@@ -32,7 +32,7 @@ export function DesktopNav() {
         href="#contact"
         className="group inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3.5 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-surface-hover"
       >
-        Get in touch
+        {COPY.navigation.getInTouch}
         <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
       </a>
     </nav>

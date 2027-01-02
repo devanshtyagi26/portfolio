@@ -1,6 +1,6 @@
 import SectionLabel from "./SectionLabel";
 import { Reveal } from "./visuals";
-import { EXPERIENCE } from "@/lib/data";
+import { COPY, EXPERIENCE } from "@/lib/data";
 import { CircleSmall } from "lucide-react";
 
 function Experience() {
@@ -8,8 +8,8 @@ function Experience() {
     <section id="experience" className="scroll-mt-24 px-4 sm:px-6 py-12 md:py-16">
       <div className="mx-auto max-w-6xl space-y-4 sm:space-y-6">
         <SectionLabel
-          kicker="Experience"
-          title="Full-stack development at LOUDER."
+          kicker={COPY.experience.kicker}
+          title={COPY.experience.title}
         />
         {EXPERIENCE.map((exp) => (
           <Reveal key={exp.company}>

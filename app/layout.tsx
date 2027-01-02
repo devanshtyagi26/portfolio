@@ -6,6 +6,7 @@ import AmbientBackground from "@/components/portfolio/AmbientBackground";
 import { ThemeProvider } from "@/components/theme-provider";
 import Nav from "@/components/portfolio/Nav";
 import Footer from "@/components/portfolio/Footer";
+import { COPY } from "@/lib/data";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -20,9 +21,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Devansh Tyagi | Software Engineer",
-  description:
-    "Software engineer working in machine learning, computational research, and full-stack development.",
+  title: COPY.metadata.title,
+  description: COPY.metadata.description,
 };
 
 export default function RootLayout({

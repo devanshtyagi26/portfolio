@@ -1,6 +1,7 @@
 import { ModeToggle } from "../Toggle";
 import { MobileNav } from "./nav/mobile-nav";
 import { DesktopNav } from "./nav/desktop-nav";
+import { PROFILE } from "@/lib/data";
 
 function Nav() {
   return (
@@ -11,7 +12,7 @@ function Nav() {
           className="flex items-center gap-2 text-sm font-medium tracking-tight"
         >
           <span className="inline-block h-2 w-2 rounded-full bg-accent" />
-          <span>Devansh Tyagi</span>
+          <span>{PROFILE.firstName} {PROFILE.lastName}</span>
         </a>
 
         <div className="flex items-center gap-4 mr-2 lg:gap-6 lg:mr-6">

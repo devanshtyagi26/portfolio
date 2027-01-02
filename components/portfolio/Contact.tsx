@@ -1,33 +1,6 @@
-import { ArrowUpRight, Mail, FileText } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "./visuals";
-import { FaGithub, FaLinkedinIn } from "react-icons/fa";
-
-const links = [
-  {
-    icon: Mail,
-    label: "Email",
-    value: "tyagidevansh3@gmail.com",
-    href: "mailto:tyagidevansh3@gmail.com",
-  },
-  {
-    icon: FaLinkedinIn,
-    label: "LinkedIn",
-    value: "/in/tyagi-devansh",
-    href: "https://linkedin.com/in/tyagi-devansh",
-  },
-  {
-    icon: FaGithub,
-    label: "GitHub",
-    value: "@devanshtyagi26",
-    href: "https://github.com/devanshtyagi26",
-  },
-  {
-    icon: FileText,
-    label: "Resume",
-    value: "Download PDF",
-    href: "/Devansh_Tyagi_Resume.pdf",
-  },
-];
+import { CONTACT_EMAIL, CONTACT_LINKS, COPY } from "@/lib/data";
 
 function Contact() {
   return (
@@ -39,7 +12,7 @@ function Contact() {
             data-scroll-node
             className="font-mono text-xs uppercase tracking-[0.25em] text-accent"
           >
-            Contact
+            {COPY.contact.kicker}
           </div>
         </Reveal>
 
@@ -47,25 +20,24 @@ function Contact() {
         <div className="mt-5 grid gap-8 md:grid-cols-[1fr_auto] md:items-end md:gap-12">
           <Reveal delay={0.05}>
             <h2 className="font-display text-balance text-4xl leading-[1.02] tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-              Interested in research,
+              {COPY.contact.title}
               <br className="hidden sm:block" />
-              engineering, or a new problem?
+              {COPY.contact.titleSecondLine}
             </h2>
             <p className="mt-4 sm:mt-5 max-w-lg text-sm sm:text-base leading-relaxed text-muted-foreground">
-              I&apos;m open to research collaborations and AI/ML roles.
-              Send me a message if you&apos;d like to discuss a project or position.
+              {COPY.contact.description}
             </p>
           </Reveal>
 
           {/* Primary CTA */}
           <Reveal delay={0.1}>
             <a
-              href="mailto:tyagidevansh3@gmail.com"
+              href={`mailto:${CONTACT_EMAIL}`}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-transform hover:-translate-y-0.5"
             >
-              Email Devansh
+              {COPY.contact.emailCta}
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
           </Reveal>
@@ -79,7 +51,7 @@ function Contact() {
         {/* Link cards */}
         <Reveal delay={0.18}>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {links.map((l) => {
+            {CONTACT_LINKS.map((l) => {
               const Icon = l.icon;
               return (
                 <a

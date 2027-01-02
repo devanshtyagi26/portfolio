@@ -1,6 +1,6 @@
 import SectionLabel from "./SectionLabel";
 import { Reveal } from "./visuals";
-import { TIMELINE } from "@/lib/data";
+import { COPY, TIMELINE } from "@/lib/data";
 
 function About() {
   return (
@@ -9,13 +9,12 @@ function About() {
         {/* Left: text */}
         <div className="flex-1 min-w-0">
           <SectionLabel
-            kicker="About"
-            title="I build and study machine learning systems."
+            kicker={COPY.about.kicker}
+            title={COPY.about.title}
           />
           <Reveal>
             <p className="max-w-prose text-base leading-relaxed text-muted-foreground sm:text-lg">
-              An ML engineer and researcher focused on model behavior,
-              uncertainty quantification, and scientific machine learning.
+              {COPY.about.description}
             </p>
           </Reveal>
         </div>
