@@ -144,6 +144,27 @@ const PROJECTS = [
     isML: true,
   },
   {
+    name: "Jarvis - Self-Hosted Server Platform",
+    flagship: false,
+    blurb:
+      "Home server built from an old laptop, running web apps, photo and media services through Cloudflare Tunnel, with a custom Android app for monitoring.",
+    points: [
+      "Set up Ubuntu Server with Docker Swarm and Dokploy to host web apps, Immich and Jellyfin, with no router port forwarding.",
+      "Built a Node.js status API and a React Native (Expo) app with an Android widget for service monitoring and remote commands.",
+      "Fixed boot failures caused by an external drive using systemd automount and a delayed Docker restart.",
+    ],
+    stack: [
+      "Ubuntu",
+      "Docker Swarm",
+      "Dokploy",
+      "Cloudflare Tunnel",
+      "Node.js",
+      "React Native",
+    ],
+    repo: "https://github.com/devanshtyagi26/My-Home-Server",
+    isML: false,
+  },
+  {
     name: "Delhi-NCR Air Quality Analysis",
     flagship: false,
     blurb:
@@ -340,6 +361,10 @@ const SKILLS: SkillCategory[] = [
         name: "SQL",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
       },
+      {
+        name: "Bash",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg",
+      },
     ],
   },
   {
@@ -357,6 +382,9 @@ const SKILLS: SkillCategory[] = [
         name: "scikit-learn",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg",
       },
+      { name: "Optuna", logo: null },
+      { name: "SHAP", logo: null },
+      { name: "Conformal Prediction", logo: null },
       {
         name: "HuggingFace",
         logo: "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
@@ -398,6 +426,10 @@ const SKILLS: SkillCategory[] = [
         name: "ONNX",
         logo: null,
       },
+      { name: "SciPy", logo: null },
+      { name: "xarray", logo: null },
+      { name: "pymatgen", logo: null },
+      { name: "matminer", logo: null },
     ],
   },
   {
@@ -432,6 +464,11 @@ const SKILLS: SkillCategory[] = [
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
       },
       {
+        name: "React Native",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+      },
+      { name: "Expo", logo: null },
+      {
         name: "GraphQL",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg",
       },
@@ -460,6 +497,30 @@ const SKILLS: SkillCategory[] = [
         name: "Git",
         logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
       },
+    ],
+  },
+  {
+    group: "Infrastructure & Self-Hosting",
+    items: [
+      {
+        name: "Ubuntu Server",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg",
+      },
+      {
+        name: "Linux",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
+      },
+      {
+        name: "Docker Swarm",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+      },
+      {
+        name: "Cloudflare Tunnel",
+        logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg",
+      },
+      { name: "Dokploy", logo: null },
+      { name: "Traefik", logo: null },
+      { name: "systemd", logo: null },
     ],
   },
 ];
