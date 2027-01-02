@@ -5,10 +5,10 @@ export const PROFILE = {
   firstName: "Devansh",
   lastName: "Tyagi",
   location: "New Delhi, India",
-  role: "Software Engineer",
+  role: "AI/ML Engineer",
   resumeFileName: "Devansh_Tyagi_Resume.pdf",
   metadataDescription:
-    "Software engineer working in machine learning, computational research, and full-stack development.",
+    "AI/ML Engineer working in machine learning, computational research, and full-stack development.",
 };
 
 export const EDUCATION = {
